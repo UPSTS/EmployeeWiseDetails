@@ -1,71 +1,55 @@
-@{
-    ViewBag.Title = "EmployeeWiseDetails";
-    Layout = null;
-}
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>UPSRTC</title>
+    <title>Employee Details - Demo</title>
     <style>
-        * {
-            box-sizing: border-box;
-        }
+        * { box-sizing: border-box; }
 
         body {
             margin: 0;
             min-height: 100vh;
-            display: flex;
-            flex-direction: column;
             font-family: Arial, Helvetica, sans-serif;
             font-size: 14px;
             color: #333;
-            background: url('@Url.Content("~/Content/images/banner-photo.jpg")') #e79bee;
-        }
-
-        .header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            background: #fff;
-            min-height: 97px;
-        }
-
-        .header img {
-            max-width: 48%;
-            max-height: 120px;
+            background: #f3d9f5;
         }
 
         .demo {
             background: #fff3cd;
             text-align: center;
-            padding: 4px;
+            padding: 6px;
             font-weight: bold;
         }
 
-        .container {
-            flex: 1;
-            padding: 8px 15px 30px;
-            background: rgba(255, 84, 239, .5);
+        .header {
+            background: #fff;
+            text-align: center;
+            padding: 24px 10px;
+            font-size: 22px;
+            font-weight: bold;
+            color: maroon;
         }
 
         .card {
             max-width: 605px;
-            margin: 0 auto;
-            padding: 22px 7px 10px;
+            margin: 20px auto;
+            padding: 22px 10px;
             text-align: center;
             border-radius: 26px;
-            background: rgba(255, 255, 255, .8);
+            background: #fff;
         }
 
         .avatar {
             width: 134px;
             height: 134px;
+            line-height: 134px;
+            margin: 0 auto;
             border-radius: 50%;
-            object-fit: cover;
-            border: 5px solid rgba(255, 255, 255, .5);
             background: #ddd;
+            font-size: 40px;
+            color: #666;
         }
 
         h1 {
@@ -73,7 +57,6 @@
             font-size: 24px;
             font-weight: normal;
             text-decoration: underline;
-            margin: 18px 0 10px;
         }
 
         table {
@@ -84,50 +67,33 @@
 
         th, td {
             border: 1px solid #444;
-            padding: 1px 2px;
+            padding: 4px 6px;
         }
 
-        th {
-            width: 31%;
-        }
-
-        .verified {
-            margin: 12px 0 4px;
-            width: 40px;
-            height: 40px;
-            border-radius: 50%;
-        }
+        th { width: 40%; }
     </style>
 </head>
 <body>
-    <div class="header">
-        <img src="@Url.Content("~/Content/images/Header1.png")" alt="Payroll Management System">
-        <img src="@Url.Content("~/Content/images/logo.png")" alt="Logo">
-    </div>
+    <div class="demo">DEMO / TEST DATA – Not an official verification</div>
+    <div class="header">Payroll Management System (Demo)</div>
 
+    <div class="card">
+        <div class="avatar">TU</div>
+        <h1>TEST USER</h1>
 
-    <div class="container">
-        <div class="card">
-            <img class="avatar" src="@Url.Content("~/Content/images/photo.jpeg")" alt="Employee photo">
-            <h1>DILEEP KUMAR</h1>
-
-            <table>
-                <tr><th>Emp. Code</th><td>UP7D000854</td></tr>
-                <tr><th>Working Type</th><td>OutSource</td></tr>
-                <tr><th>Father's/Husband's Name</th><td>KOMAL</td></tr>
-                <tr><th>Gender</th><td>M</td></tr>
-                <tr><th>Blood Group</th><td>NA</td></tr>
-                <tr><th>Date of Birth</th><td>05/06/2003</td></tr>
-                <tr><th>Date of Joining</th><td>01/11/2026</td></tr>
-                <tr><th>Designation</th><td>COMPUTER OPERATOR</td></tr>
-                <tr><th>Mobile No.</th><td>7380747042</td></tr>
-                <tr><th>Current Posting</th><td>NOIDA DEPOT</td></tr>
-                <tr><th>Address</th><td> KEKRAHO POST, BHUVANADAD, KAKARAI,DISTRICT – SANT KABIR NAGAR
-                </td></tr>
-            </table>
-
-            <img class="verified" src="@Url.Content("~/Content/images/icons8-verified.gif")" alt="">
-        </div>
+        <table>
+            <tr><th>Emp. Code</th><td>00000</td></tr>
+            <tr><th>Working Type</th><td>Test</td></tr>
+            <tr><th>Father's/Husband's Name</th><td>NA</td></tr>
+            <tr><th>Gender</th><td>NA</td></tr>
+            <tr><th>Blood Group</th><td>NA</td></tr>
+            <tr><th>Date of Birth</th><td>NA</td></tr>
+            <tr><th>Date of Joining</th><td>NA</td></tr>
+            <tr><th>Designation</th><td>NA</td></tr>
+            <tr><th>Mobile No.</th><td>0000000000</td></tr>
+            <tr><th>Current Posting</th><td>TEST DEPOT</td></tr>
+            <tr><th>Address</th><td>TEST</td></tr>
+        </table>
     </div>
 </body>
 </html>
