@@ -3,97 +3,199 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Employee Details - Demo</title>
+    <title>Employee Details</title>
+
     <style>
-        * { box-sizing: border-box; }
+        * {
+            box-sizing: border-box;
+        }
 
         body {
             margin: 0;
             min-height: 100vh;
+            display: flex;
+            flex-direction: column;
             font-family: Arial, Helvetica, sans-serif;
             font-size: 14px;
             color: #333;
-            background: #f3d9f5;
-        }
-
-        .demo {
-            background: #fff3cd;
-            text-align: center;
-            padding: 6px;
-            font-weight: bold;
+            background: url('banner-photo.jpg') center/cover fixed;
         }
 
         .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
             background: #fff;
-            text-align: center;
-            padding: 24px 10px;
-            font-size: 22px;
-            font-weight: bold;
-            color: maroon;
+            min-height: 97px;
+            padding: 8px 15px;
+        }
+
+        .header img {
+            max-width: 48%;
+            max-height: 100px;
+            object-fit: contain;
+        }
+
+        .container {
+            flex: 1;
+            padding: 20px 15px 30px;
+            background: rgba(255, 84, 239, .35);
         }
 
         .card {
             max-width: 605px;
-            margin: 20px auto;
-            padding: 22px 10px;
+            margin: 0 auto;
+            padding: 22px 12px 15px;
             text-align: center;
-            border-radius: 26px;
-            background: #fff;
+            border-radius: 20px;
+            background: rgba(255, 255, 255, .92);
+            box-shadow: 0 5px 20px rgba(0,0,0,.15);
         }
 
         .avatar {
             width: 134px;
             height: 134px;
-            line-height: 134px;
-            margin: 0 auto;
             border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #eee;
             background: #ddd;
-            font-size: 40px;
-            color: #666;
         }
 
         h1 {
             color: maroon;
             font-size: 24px;
-            font-weight: normal;
+            font-weight: bold;
             text-decoration: underline;
+            margin: 18px 0;
         }
 
         table {
             width: 100%;
             border-collapse: collapse;
             text-align: left;
+            background: white;
         }
 
         th, td {
             border: 1px solid #444;
-            padding: 4px 6px;
+            padding: 8px;
+            overflow-wrap: anywhere;
         }
 
-        th { width: 40%; }
+        th {
+            width: 38%;
+            background: #f2f2f2;
+        }
+
+        .verified {
+            margin: 12px 0 4px;
+            width: 40px;
+            height: 40px;
+        }
+
+        @@media(max-width: 480px) {
+            .header {
+                min-height: 75px;
+            }
+
+            .card {
+                padding: 15px 8px;
+            }
+
+            h1 {
+                font-size: 20px;
+            }
+
+            th, td {
+                padding: 6px 4px;
+                font-size: 12px;
+            }
+        }
     </style>
 </head>
+
 <body>
-    <div class="demo">DEMO / TEST DATA – Not an official verification</div>
-    <div class="header">Payroll Management System (Demo)</div>
 
-    <div class="card">
-        <div class="avatar">TU</div>
-        <h1>TEST USER</h1>
-
-        <table>
-            <tr><th>Emp. Code</th><td>00000</td></tr>
-            <tr><th>Working Type</th><td>Test</td></tr>
-            <tr><th>Father's/Husband's Name</th><td>NA</td></tr>
-            <tr><th>Gender</th><td>NA</td></tr>
-            <tr><th>Blood Group</th><td>NA</td></tr>
-            <tr><th>Date of Birth</th><td>NA</td></tr>
-            <tr><th>Date of Joining</th><td>NA</td></tr>
-            <tr><th>Designation</th><td>NA</td></tr>
-            <tr><th>Mobile No.</th><td>0000000000</td></tr>
-            <tr><th>Current Posting</th><td>TEST DEPOT</td></tr>
-            <tr><th>Address</th><td>TEST</td></tr>
-        </table>
+    <!-- Header Images -->
+    <div class="header">
+        <img src="Header1.png" alt="Payroll Management System">
+        <img src="logo.png" alt="Company Logo">
     </div>
+
+    <div class="container">
+        <div class="card">
+
+            <!-- Employee Photo -->
+            <img class="avatar" src="photo.jpeg" alt="Employee Photo">
+
+            <!-- Personal Details: Change employee name here -->
+            <h1>YOUR NAME</h1>
+
+            <!-- Employee Information -->
+            <!-- Replace sample values with authorized details -->
+            <table>
+                <tr>
+                    <th>Emp. Code</th>
+                    <td>XXXX000000</td>
+                </tr>
+
+                <tr>
+                    <th>Working Type</th>
+                    <td>OutSource</td>
+                </tr>
+
+                <tr>
+                    <th>Father's/Husband's Name</th>
+                    <td>Father Name</td>
+                </tr>
+
+                <tr>
+                    <th>Gender</th>
+                    <td>Not Specified</td>
+                </tr>
+
+                <tr>
+                    <th>Blood Group</th>
+                    <td>Not Specified</td>
+                </tr>
+
+                <tr>
+                    <th>Date of Birth</th>
+                    <td>DD/MM/YYYY</td>
+                </tr>
+
+                <tr>
+                    <th>Date of Joining</th>
+                    <td>DD/MM/YYYY</td>
+                </tr>
+
+                <tr>
+                    <th>Designation</th>
+                    <td>Computer Operator</td>
+                </tr>
+
+                <tr>
+                    <th>Mobile No.</th>
+                    <td>XXXXXXXXXX</td>
+                </tr>
+
+                <tr>
+                    <th>Current Posting</th>
+                    <td>Depot Name</td>
+                </tr>
+
+                <tr>
+                    <th>Address</th>
+                    <td>Your Address</td>
+                </tr>
+            </table>
+
+            <img class="verified"
+                 src="icons8-verified.gif"
+                 alt="Verified">
+
+        </div>
+    </div>
+
 </body>
 </html>
