@@ -3,8 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Employee Details</title>
-
+    <title>UPSRTC</title>
     <style>
         * {
             box-sizing: border-box;
@@ -18,6 +17,7 @@
             font-family: Arial, Helvetica, sans-serif;
             font-size: 14px;
             color: #333;
+            @*background: url('@Url.Content("~/Content/images/banner-photo.jpg")') #e79bee;*@
             background: url('banner-photo.jpg') center/cover fixed;
         }
 
@@ -27,29 +27,33 @@
             align-items: center;
             background: #fff;
             min-height: 97px;
-            padding: 8px 15px;
         }
 
         .header img {
             max-width: 48%;
-            max-height: 100px;
-            object-fit: contain;
+            max-height: 120px;
+        }
+
+        .demo {
+            background: #fff3cd;
+            text-align: center;
+            padding: 4px;
+            font-weight: bold;
         }
 
         .container {
             flex: 1;
-            padding: 20px 15px 30px;
-            background: rgba(255, 84, 239, .35);
+            padding: 8px 15px 30px;
+            background: rgba(255, 84, 239, .5);
         }
 
         .card {
             max-width: 605px;
             margin: 0 auto;
-            padding: 22px 12px 15px;
+            padding: 22px 7px 10px;
             text-align: center;
-            border-radius: 20px;
-            background: rgba(255, 255, 255, .92);
-            box-shadow: 0 5px 20px rgba(0,0,0,.15);
+            border-radius: 26px;
+            background: rgba(255, 255, 255, .8);
         }
 
         .avatar {
@@ -57,145 +61,80 @@
             height: 134px;
             border-radius: 50%;
             object-fit: cover;
-            border: 5px solid #eee;
+            border: 5px solid rgba(255, 255, 255, .5);
             background: #ddd;
         }
 
         h1 {
             color: maroon;
             font-size: 24px;
-            font-weight: bold;
+            font-weight: normal;
             text-decoration: underline;
-            margin: 18px 0;
+            margin: 18px 0 10px;
         }
 
         table {
             width: 100%;
             border-collapse: collapse;
             text-align: left;
-            background: white;
         }
 
         th, td {
             border: 1px solid #444;
-            padding: 8px;
-            overflow-wrap: anywhere;
+            padding: 1px 2px;
         }
 
         th {
-            width: 38%;
-            background: #f2f2f2;
+            width: 31%;
         }
 
         .verified {
             margin: 12px 0 4px;
             width: 40px;
             height: 40px;
-        }
-
-        @@media(max-width: 480px) {
-            .header {
-                min-height: 75px;
-            }
-
-            .card {
-                padding: 15px 8px;
-            }
-
-            h1 {
-                font-size: 20px;
-            }
-
-            th, td {
-                padding: 6px 4px;
-                font-size: 12px;
-            }
+            border-radius: 50%;
         }
     </style>
 </head>
-
 <body>
-
-    <!-- Header Images -->
     <div class="header">
+        @*<img src="@Url.Content("~/Content/images/Header1.png")" alt="Payroll Management System">
+        <img src="@Url.Content("~/Content/images/logo.png")" alt="Logo">*@
         <img src="Header1.png" alt="Payroll Management System">
-        <img src="logo.png" alt="Company Logo">
+        <img src="logo.png" alt="Logo">
     </div>
+
 
     <div class="container">
         <div class="card">
-
-            <!-- Employee Photo -->
             <img class="avatar" src="photo.jpeg" alt="Employee Photo">
 
-            <!-- Personal Details: Change employee name here -->
-            <h1>YOUR NAME</h1>
+            @*<img class="avatar" src="@Url.Content("~/Content/images/photo.jpeg")" alt="Employee photo">*@
+            <h1>DILEEP KUMAR</h1>
 
-            <!-- Employee Information -->
-            <!-- Replace sample values with authorized details -->
             <table>
-                <tr>
-                    <th>Emp. Code</th>
-                    <td>XXXX000000</td>
-                </tr>
-
-                <tr>
-                    <th>Working Type</th>
-                    <td>OutSource</td>
-                </tr>
-
-                <tr>
-                    <th>Father's/Husband's Name</th>
-                    <td>Father Name</td>
-                </tr>
-
-                <tr>
-                    <th>Gender</th>
-                    <td>Not Specified</td>
-                </tr>
-
-                <tr>
-                    <th>Blood Group</th>
-                    <td>Not Specified</td>
-                </tr>
-
-                <tr>
-                    <th>Date of Birth</th>
-                    <td>DD/MM/YYYY</td>
-                </tr>
-
-                <tr>
-                    <th>Date of Joining</th>
-                    <td>DD/MM/YYYY</td>
-                </tr>
-
-                <tr>
-                    <th>Designation</th>
-                    <td>Computer Operator</td>
-                </tr>
-
-                <tr>
-                    <th>Mobile No.</th>
-                    <td>XXXXXXXXXX</td>
-                </tr>
-
-                <tr>
-                    <th>Current Posting</th>
-                    <td>Depot Name</td>
-                </tr>
-
+                <tr><th>Emp. Code</th><td>UP7D000854</td></tr>
+                <tr><th>Working Type</th><td>OutSource</td></tr>
+                <tr><th>Father's/Husband's Name</th><td>KOMAL</td></tr>
+                <tr><th>Gender</th><td>M</td></tr>
+                <tr><th>Blood Group</th><td>NA</td></tr>
+                <tr><th>Date of Birth</th><td>05/06/2003</td></tr>
+                <tr><th>Date of Joining</th><td>01/11/2026</td></tr>
+                <tr><th>Designation</th><td>COMPUTER OPERATOR</td></tr>
+                <tr><th>Mobile No.</th><td>7380747042</td></tr>
+                <tr><th>Current Posting</th><td>NOIDA DEPOT</td></tr>
                 <tr>
                     <th>Address</th>
-                    <td>Your Address</td>
+                    <td>
+                        KEKRAHO POST, BHUVANADAD, KAKARAI,DISTRICT – SANT KABIR NAGAR
+                    </td>
                 </tr>
             </table>
-
             <img class="verified"
                  src="icons8-verified.gif"
                  alt="Verified">
-
+            @*<img class="verified" src="@Url.Content("~/Content/images/icons8-verified.gif")" alt="">*@
         </div>
     </div>
-
 </body>
 </html>
